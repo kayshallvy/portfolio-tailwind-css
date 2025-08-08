@@ -1,16 +1,33 @@
 {
   "name": "portofolio-css",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Portfolio website modern dan responsif dengan Tailwind CSS",
+  "main": "index.html",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "serve": "npx live-server --port=3000",
+    "start": "npm run dev & npm run serve"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": [
+    "portfolio",
+    "tailwindcss",
+    "responsive",
+    "web-development",
+    "javascript"
+  ],
+  "author": "Monkay",
+  "license": "MIT",
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.11",
     "tailwindcss": "^4.1.11"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portofolio-css.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/portofolio-css/issues"
+  },
+  "homepage": "https://github.com/yourusername/portofolio-css#readme"
 }
